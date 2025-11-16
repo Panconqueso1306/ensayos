@@ -1,0 +1,5 @@
+{
+  "name": "Generador de Ensayos Académicos",
+  "description": "Una aplicación web que utiliza la API de Gemini para generar ensayos académicos completos y bien estructurados en español, siguiendo reglas académicas estrictas.",
+  "requestFramePermissions": []
+}
